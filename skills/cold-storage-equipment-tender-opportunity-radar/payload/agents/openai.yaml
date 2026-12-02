@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "冷库设备招投标采购机会雷达"
+display_name_en: "Cold Storage Equipment Tender Opportunity Radar"
+short_description: "查询冷库设备（制冷设备、库体保温围护、库内仓储设备与冷库配套）招投标采购机会，按设备类别与采购形态分层整理。"
+description: "查询冷库设备招投标采购机会，覆盖制冷设备（冷库机组、压缩机、冷凝器、蒸发器、冷风机、速冻与制冰设备）、库体保温围护（冷库板、保温材料、冷库门）、库内仓储设备（货架、堆垛机、穿梭车、冷库叉车、托盘）与冷库配套（制冷管道阀门、融霜、温控、电控）；按成套设备、单机设备、配件耗材、安装调试、维修改造分层，依据原文整理制冷量工况、温层、采购阶段、资质工期、金额口径与原文证据；默认全国近30个自然日第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $cold-storage-equipment-tender-opportunity-radar 查询与整理冷库设备招投标采购机会；默认全国近30个自然日第1页，可按地区、设备类别、采购形态和排除条件调整，缺密钥时停止接口调用并给出开通指引。"
+examples_zh:
+  - "查全国近30天冷库制冷设备与速冻设备招投标采购项目，先看第1页。"
+  - "查冷库板、冷库门与库内堆垛机、穿梭车采购，区分成套设备、单机与安装调试分项。"
+  - "分析近6个月冷库设备中标线索，说明制冷量工况、设备类别和金额口径。"
+examples_en:
+  - "Find nationwide cold room refrigeration and quick-freeze equipment tenders from the past 30 days, starting with page one."
+  - "Find cold room panels, doors, stacker cranes and shuttles, separating complete equipment, single units and installation."
+  - "Analyze six months of cold storage equipment awards by cooling capacity basis, equipment category and amount basis."
+interface:
+  display_name: "冷库设备招投标采购机会雷达"
+  short_description: "查询冷库设备（制冷设备、库体保温围护、库内仓储设备与冷库配套）招投标采购机会，按设备类别与采购形态分层整理。"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $cold-storage-equipment-tender-opportunity-radar 查询冷库设备招投标采购机会，并按设备类别与采购形态分层整理。"
